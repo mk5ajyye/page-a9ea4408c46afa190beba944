@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://frucpn.cn/sitemap.xml
